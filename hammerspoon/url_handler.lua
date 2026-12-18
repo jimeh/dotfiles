@@ -15,6 +15,7 @@ local obj = {
 
 local browser_bundle_ids = {
   arc       = 'company.thebrowser.Browser',
+  ardia     = 'com.ardia.browser',
   brave     = 'com.brave.Browser',
   camino    = 'org.mozilla.camino',
   chrome    = 'com.google.Chrome',

@@ -68,7 +68,7 @@ end
 local uh = require('url_handler')
 
 local function init_url_handler()
-  uh.default_handler = uh.browsers.arc
+  uh.default_handler = uh.browsers.ardia
   uh.url_patterns    = {
     {
       { "%://meet.google.com/" }, uh.browsers.chrome, nil,
