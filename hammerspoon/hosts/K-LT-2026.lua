@@ -19,9 +19,13 @@ local function init_hotkeys()
   apptoggle:bind({ 'cmd', 'ctrl' }, 'D', { 'Mail+ for Gmail' }, { 'Notion Mail' })
   apptoggle:bind({ 'cmd', 'ctrl' }, 'F', { 'GitButler' })
   apptoggle:bind({ 'cmd', 'ctrl' }, 'G', { 'Helium' })
-  apptoggle:bind({ 'cmd', 'ctrl' }, 'T', { 'TeamSpeak 3', '/Applications/TeamSpeak 3 Client.app' })
-  apptoggle:bind({ 'cmd', 'ctrl' }, 'X', { 'Notion' })
+  apptoggle:bind({ 'cmd', 'ctrl' }, 'X', { 'Notion' }, { 'Obsidian' })
   apptoggle:bind({ 'cmd', 'ctrl' }, 'Z', { 'Slack' })
+
+  apptoggle:bind({ 'cmd', 'ctrl' }, 'T',
+    { 'Krystopia Client' },
+    { 'TeamSpeak 3', '/Applications/TeamSpeak 3 Client.app' }
+  )
 
   apptoggle:bind({ 'cmd', 'ctrl' }, '3',
     { 'T3 Code (Nightly)' },
