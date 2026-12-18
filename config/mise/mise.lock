@@ -3028,25 +3028,25 @@ specifiers = ["latest"]
 version = "2.0.0"
 backend = "pipx:dmgbuild"
 specifiers = ["latest"]
-uv = { path = ".mise/locks/pipx-dmgbuild/2.0.0", digest = "sha256:fadddbcdbc3409f8f65d0193935975fb3d4303e55fef1a339fa3e993cc8a7802" }
+uv = { path = "locks/pipx-dmgbuild/2.0.0", digest = "sha256:fadddbcdbc3409f8f65d0193935975fb3d4303e55fef1a339fa3e993cc8a7802" }
 
 [[tools."pipx:fonttools"]]
 version = "4.69.1"
 backend = "pipx:fonttools"
 specifiers = ["latest"]
-uv = { path = ".mise/locks/pipx-fonttools/4.69.1", digest = "sha256:6ee997c943d9462cdfb9c35daea28c8dba65d7116d54b63c08ebdbe73c2b5040" }
+uv = { path = "locks/pipx-fonttools/4.69.1", digest = "sha256:6ee997c943d9462cdfb9c35daea28c8dba65d7116d54b63c08ebdbe73c2b5040" }
 
 [[tools."pipx:pipx"]]
 version = "1.21.5"
 backend = "pipx:pipx"
 specifiers = ["latest"]
-uv = { path = ".mise/locks/pipx-pipx/1.21.5", digest = "sha256:18ac641b7b29c6d2367fd5c31c568465f51adb189ebfa03018210b718fd68903" }
+uv = { path = "locks/pipx-pipx/1.21.5", digest = "sha256:18ac641b7b29c6d2367fd5c31c568465f51adb189ebfa03018210b718fd68903" }
 
 [[tools."pipx:toml-sort"]]
 version = "0.26.0"
 backend = "pipx:toml-sort"
 specifiers = ["latest"]
-uv = { path = ".mise/locks/pipx-toml-sort/0.26.0", digest = "sha256:1ac7a81970cd3dc4da01ac1d0dfedec0bc91db3ee37c1270b8e40ba64200250e" }
+uv = { path = "locks/pipx-toml-sort/0.26.0", digest = "sha256:1ac7a81970cd3dc4da01ac1d0dfedec0bc91db3ee37c1270b8e40ba64200250e" }
 
 [[tools."pipx:xkeysnail"]]
 version = "0.4.0"
