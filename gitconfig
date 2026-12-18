@@ -86,9 +86,11 @@
 [gitlab]
 	user = jimeh
 [credential "https://github.com"]
+	helper =
 	helper = !~/.dotfiles/bin/gh-git-credential-helper
 	# helper = !cd ~/ && op plugin run -- gh auth git-credential
 [credential "https://gist.github.com"]
+	helper =
 	helper = !~/.dotfiles/bin/gh-git-credential-helper
 	# helper = !cd ~/ && op plugin run -- gh auth git-credential
 [url "https://github.com/"]
