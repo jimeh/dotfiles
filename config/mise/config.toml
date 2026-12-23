@@ -46,6 +46,9 @@ uvx = true
 # Precompiled binaries causes issues with Ruby LSP.
 compile = true
 
+[settings.self_update]
+auto = true
+
 [tools]
 # Go-based tools.
 go = "latest"
@@ -68,6 +71,8 @@ bun = "latest"
 "npm:http-server" = "latest"
 "npm:httpsnippet" = "latest"
 "npm:localtunnel" = "latest"
+"npm:oxfmt" = "latest"
+"npm:oxlint" = "latest"
 "npm:sentry" = "latest"
 "npm:skills" = "latest"
 "npm:svgo" = "latest"
@@ -111,6 +116,7 @@ cargo-binstall = "latest"
 "github:ouch-org/ouch" = "latest"
 1password = "latest"
 actionlint = "latest"
+arbitre = "latest"
 bat = "latest"
 bat-extras = "latest"
 buf = "latest"
