@@ -476,62 +476,62 @@ url = "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-x6
 url_api = "https://api.github.com/repos/oven-sh/bun/releases/assets/900961075"
 
 [[tools.cargo-binstall]]
-version = "1.30.0"
+version = "1.31.0"
 backend = "aqua:cargo-bins/cargo-binstall"
 specifiers = ["latest"]
 
 [tools.cargo-binstall."platforms.linux-arm64"]
-checksum = "sha256:2cd9442a9e63aa054c2480c348b734c4199d99e36309224d88fcdf34a04a2d42"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-aarch64-unknown-linux-gnu.tgz"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870828876"
+checksum = "sha256:bfcb4a82e38fb8275dd314c26934e67f03bae51d4c92b1011af55676d943664b"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-aarch64-unknown-linux-gnu.tgz"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/911788997"
 provenance = "github-attestations"
 
 [tools.cargo-binstall."platforms.linux-arm64-musl"]
-checksum = "sha256:a6ecf6ba095275c13bf859566a541e820c699346250c57ea8d17b222050aaef7"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-aarch64-unknown-linux-musl.tgz"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870828919"
+checksum = "sha256:73c7779ddadec62e9186622613e2ac6c3afa5501b7dfbbefe06c095e053a54b9"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-aarch64-unknown-linux-musl.tgz"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/911789099"
 provenance = "github-attestations"
 
 [tools.cargo-binstall."platforms.linux-x64"]
-checksum = "sha256:e469056e76921e9b09201e170a84970a62f2bac91cdb6e58db722f5d478cb9fe"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-unknown-linux-gnu.tgz"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870829442"
+checksum = "sha256:1d847cf0f8ef1a8ef8fca22efd0a0978ef1f3d5e999e24b6b0f3b8570179c76a"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-x86_64-unknown-linux-gnu.tgz"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/911789821"
 provenance = "github-attestations"
 
 [tools.cargo-binstall."platforms.linux-x64-baseline"]
-checksum = "sha256:e469056e76921e9b09201e170a84970a62f2bac91cdb6e58db722f5d478cb9fe"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-unknown-linux-gnu.tgz"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870829442"
+checksum = "sha256:1d847cf0f8ef1a8ef8fca22efd0a0978ef1f3d5e999e24b6b0f3b8570179c76a"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-x86_64-unknown-linux-gnu.tgz"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/911789821"
 provenance = "github-attestations"
 
 [tools.cargo-binstall."platforms.linux-x64-musl"]
-checksum = "sha256:228d7123924318c2c1d86dbdac773660d8234e2c3de72f3f364de470b1f79467"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-unknown-linux-musl.tgz"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870829481"
+checksum = "sha256:de50c507b1af1c336d4d2f509af572a432a635d5555168d9990648a537ad4e1a"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-x86_64-unknown-linux-musl.tgz"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/911789878"
 provenance = "github-attestations"
 
 [tools.cargo-binstall."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:228d7123924318c2c1d86dbdac773660d8234e2c3de72f3f364de470b1f79467"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-unknown-linux-musl.tgz"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870829481"
+checksum = "sha256:de50c507b1af1c336d4d2f509af572a432a635d5555168d9990648a537ad4e1a"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-x86_64-unknown-linux-musl.tgz"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/911789878"
 provenance = "github-attestations"
 
 [tools.cargo-binstall."platforms.macos-arm64"]
-checksum = "sha256:8314c340c0fa8c14e86cc3f7201dbb06b6be9a6a734a40b1dbf0e2f8260594c4"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-aarch64-apple-darwin.zip"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870828700"
+checksum = "sha256:9dad838c85cd01419f0d8ad91c79a420f3e3d64ddaddd9fbed4187086540e6ea"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-aarch64-apple-darwin.zip"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/911788717"
 provenance = "github-attestations"
 
 [tools.cargo-binstall."platforms.macos-x64"]
-checksum = "sha256:c3308a126b28d782b7ce40f395615d6091a56e94b982286939764bcf2737d709"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-apple-darwin.zip"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870829266"
+checksum = "sha256:77012bc83ef535d485dc505f1f944aedd08773377fb1ff228c3a5658aae5154c"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-x86_64-apple-darwin.zip"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/911789613"
 provenance = "github-attestations"
 
 [tools.cargo-binstall."platforms.macos-x64-baseline"]
-checksum = "sha256:c3308a126b28d782b7ce40f395615d6091a56e94b982286939764bcf2737d709"
-url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.30.0/cargo-binstall-x86_64-apple-darwin.zip"
-url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/870829266"
+checksum = "sha256:77012bc83ef535d485dc505f1f944aedd08773377fb1ff228c3a5658aae5154c"
+url = "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.31.0/cargo-binstall-x86_64-apple-darwin.zip"
+url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/assets/911789613"
 provenance = "github-attestations"
 
 [[tools."cargo:bacon"]]
@@ -1473,7 +1473,7 @@ url_api = "https://api.github.com/repos/jimeh/airplan/releases/assets/920966442"
 provenance = "github-attestations"
 
 [[tools."github:jimeh/hucode"]]
-version = "0.0.88"
+version = "0.0.107"
 backend = "github:jimeh/hucode"
 specifiers = ["latest"]
 
@@ -1481,39 +1481,39 @@ specifiers = ["latest"]
 matching = "hucode-cli"
 
 [tools."github:jimeh/hucode"."platforms.linux-arm64"]
-checksum = "sha256:79c22e90554df88c233ff1343cb22526106605e6566cd03c31e220ca4ed591c6"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.88/hucode-cli-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/591781014"
+checksum = "sha256:f2721c9efd5442351681d5eadade341371a33180dfbfbf5601b1f9b84934e842"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075467"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-arm64-musl"]
-checksum = "sha256:79c22e90554df88c233ff1343cb22526106605e6566cd03c31e220ca4ed591c6"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.88/hucode-cli-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/591781014"
+checksum = "sha256:f2721c9efd5442351681d5eadade341371a33180dfbfbf5601b1f9b84934e842"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075467"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-x64"]
-checksum = "sha256:41d6e95dd923d950f7cc855c350e98e954085c00e75293f028d5bf0a68cb78f4"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.88/hucode-cli-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/591781010"
+checksum = "sha256:4172061118044503f07dcce88dc79675756dfe3b157514ece709e64030357091"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075457"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-x64-baseline"]
-checksum = "sha256:41d6e95dd923d950f7cc855c350e98e954085c00e75293f028d5bf0a68cb78f4"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.88/hucode-cli-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/591781010"
+checksum = "sha256:4172061118044503f07dcce88dc79675756dfe3b157514ece709e64030357091"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075457"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-x64-musl"]
-checksum = "sha256:41d6e95dd923d950f7cc855c350e98e954085c00e75293f028d5bf0a68cb78f4"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.88/hucode-cli-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/591781010"
+checksum = "sha256:4172061118044503f07dcce88dc79675756dfe3b157514ece709e64030357091"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075457"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:41d6e95dd923d950f7cc855c350e98e954085c00e75293f028d5bf0a68cb78f4"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.88/hucode-cli-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/591781010"
+checksum = "sha256:4172061118044503f07dcce88dc79675756dfe3b157514ece709e64030357091"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075457"
 provenance = "github-attestations"
 
 [[tools."github:jimeh/treeboot"]]
@@ -3030,7 +3030,7 @@ backend = "npm:agent-browser"
 specifiers = ["latest"]
 
 [[tools."npm:ccusage"]]
-version = "20.1.3"
+version = "20.1.4"
 backend = "npm:ccusage"
 specifiers = ["latest"]
 
@@ -3070,7 +3070,7 @@ backend = "npm:sentry"
 specifiers = ["latest"]
 
 [[tools."npm:skills"]]
-version = "1.11.0"
+version = "1.12.1"
 backend = "npm:skills"
 specifiers = ["latest"]
 
