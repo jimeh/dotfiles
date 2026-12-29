@@ -1415,7 +1415,7 @@ url_api = "https://api.github.com/repos/jimeh/airplan/releases/assets/920966442"
 provenance = "github-attestations"
 
 [[tools."github:jimeh/hucode"]]
-version = "0.0.107"
+version = "0.0.108"
 backend = "github:jimeh/hucode"
 specifiers = ["latest"]
 
@@ -1423,39 +1423,39 @@ specifiers = ["latest"]
 matching = "hucode-cli"
 
 [tools."github:jimeh/hucode"."platforms.linux-arm64"]
-checksum = "sha256:f2721c9efd5442351681d5eadade341371a33180dfbfbf5601b1f9b84934e842"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075467"
+checksum = "sha256:477c902178c46a8b4d80de760957dc8ca3776cfb033619d6cb156dfe412ba312"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/934938798"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-arm64-musl"]
-checksum = "sha256:f2721c9efd5442351681d5eadade341371a33180dfbfbf5601b1f9b84934e842"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075467"
+checksum = "sha256:477c902178c46a8b4d80de760957dc8ca3776cfb033619d6cb156dfe412ba312"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/934938798"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-x64"]
-checksum = "sha256:4172061118044503f07dcce88dc79675756dfe3b157514ece709e64030357091"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075457"
+checksum = "sha256:79d792c16f3cb81ec99d66b3e4dd86e186421366f88dae7fa8f68eb87f4f9f15"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/934938804"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-x64-baseline"]
-checksum = "sha256:4172061118044503f07dcce88dc79675756dfe3b157514ece709e64030357091"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075457"
+checksum = "sha256:79d792c16f3cb81ec99d66b3e4dd86e186421366f88dae7fa8f68eb87f4f9f15"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/934938804"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-x64-musl"]
-checksum = "sha256:4172061118044503f07dcce88dc79675756dfe3b157514ece709e64030357091"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075457"
+checksum = "sha256:79d792c16f3cb81ec99d66b3e4dd86e186421366f88dae7fa8f68eb87f4f9f15"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/934938804"
 provenance = "github-attestations"
 
 [tools."github:jimeh/hucode"."platforms.linux-x64-musl-baseline"]
-checksum = "sha256:4172061118044503f07dcce88dc79675756dfe3b157514ece709e64030357091"
-url = "https://github.com/jimeh/hucode/releases/download/v0.0.107/hucode-cli-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/918075457"
+checksum = "sha256:79d792c16f3cb81ec99d66b3e4dd86e186421366f88dae7fa8f68eb87f4f9f15"
+url = "https://github.com/jimeh/hucode/releases/download/v0.0.108/hucode-cli-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/jimeh/hucode/releases/assets/934938804"
 provenance = "github-attestations"
 
 [[tools."github:jimeh/treeboot"]]
