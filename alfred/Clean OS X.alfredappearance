@@ -22,12 +22,13 @@
         "color" : "#000000E5"
       },
       "iconPaddingHorizontal" : 4,
+      "roundness" : 0,
       "paddingVertical" : 3,
       "iconSize" : 40
     },
     "search" : {
-      "paddingVertical" : 4,
-      "background" : "#FFFFFF00",
+      "backgroundSelected" : "#B2D7FFFF",
+      "paddingHorizontal" : 8,
       "spacing" : 10,
       "text" : {
         "size" : 34,
@@ -35,7 +36,9 @@
         "font" : "System Light",
         "color" : "#000000FF"
       },
-      "backgroundSelected" : "#B2D7FFFF"
+      "background" : "#FFFFFF00",
+      "roundness" : 0,
+      "paddingVertical" : 4
     },
     "window" : {
       "color" : "#FFFFFFE5",
@@ -44,14 +47,16 @@
       "borderPadding" : 0,
       "borderColor" : "#0000007F",
       "blur" : 10,
-      "roundness" : 3,
+      "roundness" : 8,
       "paddingVertical" : 10
     },
+    "blurMode" : 2,
     "credit" : "Jim Myhrberg (jimeh)",
     "separator" : {
       "color" : "#CBCBCBF3",
       "thickness" : 0
     },
+    "appearanceMode" : 0,
     "scrollbar" : {
       "color" : "#A9A9A9FF",
       "thickness" : 2
